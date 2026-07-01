@@ -1,36 +1,59 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SkyWay — Next-Gen Airport & Flight Booking
 
-## Getting Started
+A cinematic, AI-assisted flight booking and airport management experience. Search
+flights across 180+ destinations, pick seats on an interactive map, pay through a
+simulated checkout, and manage operations from a live admin dashboard — all with a
+premium, airline-grade interface.
 
-First, run the development server:
+![Next.js](https://img.shields.io/badge/Next.js-16-black?logo=next.js)
+![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6?logo=typescript)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-v4-38bdf8?logo=tailwindcss)
+
+## Highlights
+
+- **Cinematic 4K hero** with a full-bleed aviation backdrop and a floating glass search card.
+- **AI flight suggestions** with confidence scoring and savings callouts.
+- **Interactive seat selector** and a mock payment flow — no real charges.
+- **Live admin radar & dashboard** built with Recharts.
+- **Framer Motion** micro-interactions throughout.
+- **Mock mode by default** — runs end-to-end with zero external services.
+
+## Tech stack
+
+- **Framework:** Next.js 16 (App Router, React 19, React Compiler) · TypeScript
+- **Styling:** Tailwind CSS v4 · custom glass/mesh utilities
+- **Motion:** Framer Motion
+- **Charts:** Recharts
+- **State:** Zustand
+- **Backend (real mode):** Supabase · Stripe (optional)
+
+## Getting started
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev   # http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+The app runs in **mock mode** (`NEXT_PUBLIC_USE_MOCK_DATA=true`) out of the box.
+To connect real services, set the Supabase and Stripe values in `.env.local`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Command | Description |
+|---|---|
+| `npm run dev` | Start the dev server |
+| `npm run build` | Production build |
+| `npm run start` | Serve the production build |
+| `npm run lint` | Lint |
 
-## Learn More
+## Deployment
 
-To learn more about Next.js, take a look at the following resources:
+Deployed on **Vercel** in mock mode, so the live demo needs no backend.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+vercel --prod
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Credits
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Hero and imagery via [Unsplash](https://unsplash.com).
